@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -329,6 +328,15 @@ section{padding:5.5rem 0}
   gap:1rem
 }
 
+/* Automatic numbering for playlist cards only */
+.playlists .grid{counter-reset:playlist}
+.playlists .card{counter-increment:playlist}
+.playlists .card h3::before{
+  content:counter(playlist) ". ";
+  color:var(--teal);
+  font-weight:900
+}
+
 .card{
   background:white;
   border:1px solid #eadfca;
@@ -559,7 +567,7 @@ footer{background:#0c1a2a;color:#d5e0e9;padding:2.5rem 0}
     <div class="section-head reveal">
       <div>
         <div class="kicker">Explore</div>
-        <h2>Find your next adventure</h2>
+        <h2>Explore our Playlists</h2>
       </div>
       <p>Every playlist is another corner of Harmony Island. Choose a card to discover songs, stories, learning and fun.</p>
     </div>
@@ -643,6 +651,11 @@ footer{background:#0c1a2a;color:#d5e0e9;padding:2.5rem 0}
       <article class="card reveal">
         <div><div class="icon">⚽</div><h3>Gratitude and World Cup</h3><p>Explore gratitude and football-themed adventures.</p></div>
         <a href="https://www.youtube.com/playlist?list=PLTCGQRJgfecO9IC5OnlVgr6g0i9zleASz" target="_blank" rel="noopener">Watch Playlist →</a>
+      </article>
+
+      <article class="card reveal">
+        <div><div class="icon">🧭</div><h3>Pip’s Learning Adventures</h3><p>Join Pip for fun-filled learning, discoveries and exciting educational adventures.</p></div>
+        <a href="https://www.youtube.com/watch?v=8O6okDtte_I&amp;list=PLN-dq4H7k_0g" target="_blank" rel="noopener">Watch Playlist →</a>
       </article>
     </div>
   </div>
